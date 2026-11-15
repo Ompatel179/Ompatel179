@@ -99,7 +99,6 @@ I build something small with each one, so it ends up in a repo and not just in m
 I'm happy to talk about ML systems, backend performance, or a role you think I'd fit.
 
 - LinkedIn: [linkedin.com/in/op179](https://www.linkedin.com/in/op179/)
-- Email: [omnpatel179@gmail.com](mailto:omnpatel179@gmail.com)
 - Resumes: [ML / AI](resume/Om_Patel_Resume_ML_AI.pdf) · [Software engineering](resume/Om_Patel_Resume_SWE.pdf) · [Forward-deployed engineering](resume/Om_Patel_Resume_FDE.pdf)
 - Portfolio: [ompatel179.github.io](https://ompatel179.github.io)
 
