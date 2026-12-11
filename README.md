@@ -87,8 +87,8 @@ I build something small with each one, so it ends up in a repo and not just in m
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- Pushed to `main` in [BIC-Project](https://github.com/RishiiShah/BIC-Project) <sub>·&nbsp;Dec&nbsp;10</sub>
 - Pushed to `om/search-practice-market-stops` in [Programming-Finance](https://github.com/RishiiShah/Programming-Finance) <sub>·&nbsp;Dec&nbsp;06</sub>
-- Pushed to `main` in [Ompatel179.github.io](https://github.com/Ompatel179/Ompatel179.github.io) <sub>·&nbsp;Nov&nbsp;14</sub>
 - Pushed to `main` in [Ompatel179.github.io](https://github.com/Ompatel179/Ompatel179.github.io) <sub>·&nbsp;Nov&nbsp;14</sub>
 - Pushed to `main` in [Ompatel179.github.io](https://github.com/Ompatel179/Ompatel179.github.io) <sub>·&nbsp;Nov&nbsp;14</sub>
 - Pushed to `main` in [Ompatel179.github.io](https://github.com/Ompatel179/Ompatel179.github.io) <sub>·&nbsp;Nov&nbsp;14</sub>
